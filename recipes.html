@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recipes | Natalie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { warmwhite: '#f8f5f2', palePink: '#f4e7e8', sand: '#e8dfd6', taupe: '#d8cfc7', rose: '#d9bfc3', charcoal: '#2f2f2f', softblack: '#1f1f1f' }, fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'] } } } };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-warmwhite text-charcoal font-sans">
+    <header class="fixed top-0 inset-x-0 z-50 bg-warmwhite/80 backdrop-blur-md border-b border-sand">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="index.html" class="flex items-center gap-2">
+            <span class="text-2xl font-serif tracking-wide text-softblack">Natalie</span>
+            <span class="text-sm text-softblack/70">| Vegan Lifestyle</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-6 text-sm">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">Start Here</a>
+            <a href="services.html" class="nav-link">Work With Me</a>
+            <a href="nutrition.html" class="nav-link">Nutrition</a>
+            <div class="relative group">
+              <a href="blog.html" class="nav-link">Journal</a>
+              <div class="absolute left-0 mt-2 hidden group-hover:block bg-white border border-sand rounded-lg shadow-soft min-w-[160px] py-2 nav-dropdown">
+                <a href="blog.html" class="block px-4 py-2 nav-link">Blog</a>
+                <a href="recipes.html" class="block px-4 py-2 nav-link active">Recipes</a>
+              </div>
+            </div>
+            <a href="reading.html" class="nav-link">Love List</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+          </nav>
+          <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-sand text-softblack" aria-label="Toggle navigation">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden border-t border-sand bg-warmwhite">
+        <div class="px-4 py-3 space-y-2 text-sm">
+          <a href="index.html" class="block">Home</a>
+          <a href="about.html" class="block">Start Here</a>
+          <a href="services.html" class="block">Work With Me</a>
+          <a href="nutrition.html" class="block">Nutrition</a>
+          <a href="blog.html" class="block">Journal (Blog)</a>
+          <a href="recipes.html" class="block">Recipes</a>
+          <a href="reading.html" class="block">Love List</a>
+          <a href="contact.html" class="block">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-20">
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="font-serif text-4xl text-softblack">Recipes</h1>
+        <p class="mt-2 text-softblack/80">A curated gallery of plant-based recipes.</p>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 opacity-0 translate-y-2 transition-all duration-700" data-reveal>
+          <article class="rounded-xl bg-white shadow overflow-hidden card-lift">
+            <video class="portrait-video w-full object-cover" src="r1.MP4" muted autoplay loop playsinline controls preload="metadata" aria-label="Gut-loving smoothie — polyphenols, antioxidants, pre/probiotics, fiber, vitamins and minerals"></video>
+            <div class="p-6">
+              <h3 class="font-serif text-xl">Gut-loving smoothie 🩷</h3>
+              <p class="mt-1 text-softblack/80 text-sm">Polyphenols, antioxidants, pre & probiotics, fiber, and key vitamins/minerals. Bananas, strawberries, morello cherries, coconut yogurt, açai, coconut water.</p>
+              <a href="https://www.instagram.com/reel/DADNjbxItjS/" target="_blank" rel="noopener" class="mt-2 inline-block text-softblack underline underline-offset-4 decoration-sand">View on Instagram →</a>
+            </div>
+          </article>
+          <article class="rounded-xl bg-white shadow overflow-hidden card-lift">
+            <video class="portrait-video w-full object-cover" src="r2.MP4" muted autoplay loop playsinline controls preload="metadata" aria-label="Antioxidant packed berry mocktail — tart, refreshing, fiber-rich"></video>
+            <div class="p-6">
+              <h3 class="font-serif text-xl">🍓 Antioxidant packed berry mocktail 🍓</h3>
+              <p class="mt-1 text-softblack/80 text-sm">Tart and refreshing, less sweet. Coconut water, cherry juice, raspberries, strawberries, chia, pomegranate.</p>
+              <a href="https://www.instagram.com/reel/C6JtI7JoUPX/" target="_blank" rel="noopener" class="mt-2 inline-block text-softblack underline underline-offset-4 decoration-sand">View on Instagram →</a>
+            </div>
+          </article>
+          <article class="rounded-xl bg-white shadow overflow-hidden card-lift">
+            <video class="portrait-video w-full object-cover" src="r3.MP4" muted autoplay loop playsinline controls preload="metadata" aria-label="Fudgy chocolatey energy bites — dates, nut butter, cacao, rolled in hemp"></video>
+            <div class="p-6">
+              <h3 class="font-serif text-xl">✨ Fudgy chocolatey energy bites ✨</h3>
+              <p class="mt-1 text-softblack/80 text-sm">Four-ingredient bites: medjool dates, smooth nut butter, raw cacao; roll in hemp seeds. Mineral- and micronutrient‑rich.</p>
+              <a href="https://www.instagram.com/reel/C4vmBYeqVn6/" target="_blank" rel="noopener" class="mt-2 inline-block text-softblack underline underline-offset-4 decoration-sand">View on Instagram →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-sand bg-warmwhite">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="font-serif text-xl text-softblack">Let’s Connect</h4>
+          <p class="mt-2 text-softblack/80">For collaborations and inquiries, reach out or join the newsletter.</p>
+          <div class="mt-4 flex gap-3">
+            <a href="https://www.instagram.com/compassionatelynatalie/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 inline-flex items-center justify-center rounded-full border border-taupe hover:bg-palePink/60">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9A4.5 4.5 0 0 1 16.5 21h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3zm0 0L7.5 3m9 0L16.5 3M12 8.25a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5zm5.25-.75h.008v.008H17.25V7.5z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="w-9 h-9 inline-flex items-center justify-center rounded-full border border-taupe hover:bg-palePink/60">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 3.5c1.5.1 2.7 1.3 2.8 2.8.3 2.7.3 5.4 0 8.1-.1 1.5-1.3 2.7-2.8 2.8-3.2.2-6.4.2-9.6 0-1.5-.1-2.7-1.3-2.8-2.8-.3-2.7-.3-5.4 0-8.1.1-1.5 1.3-2.7 2.8-2.8 3.2-.2 6.4-.2 9.6 0ZM10 8l6 4-6 4V8Z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="w-9 h-9 inline-flex items-center justify-center rounded-full border border-taupe hover:bg-palePink/60">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c1 .9 2.2 1.5 3.5 1.6v3.2c-1.7-.1-3.3-.7-4.7-1.7v7.3c0 3-2.4 5.4-5.4 5.4S4.6 16.4 4.6 13.4s2.4-5.4 5.4-5.4c.4 0 .7 0 1 .1v3.1c-.3-.1-.6-.1-1-.1-1.3 0-2.3 1-2.3 2.3s1 2.3 2.3 2.3 2.3-1 2.3-2.3V3h2.9z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-serif text-xl text-softblack">Newsletter</h4>
+          <form id="newsletterForm" class="mt-3 flex max-w-md">
+            <input type="email" required placeholder="Email address" class="flex-1 px-4 py-2 rounded-l-lg border border-taupe focus:outline-none focus:ring-1 focus:ring-sage" />
+            <button class="px-4 py-2 rounded-r-lg bg-palePink text-softblack border border-taupe hover:bg-rose/50">Join</button>
+          </form>
+          <p id="newsletterMsg" class="mt-2 text-sm text-softblack/70"></p>
+        </div>
+        <div class="text-sm text-softblack/70">
+          <p>© <span id="year"></span> Natalie | Vegan Lifestyle</p>
+          <p class="mt-1">Designed with care and modern simplicity.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="scripts.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+/* Global modern touches */
+html { scroll-behavior: smooth; }
+
+/* Animated underline for nav links */
+.nav-link { position: relative; padding-bottom: 2px; }
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 0%; height: 1px;
+  background: currentColor;
+  transition: width 200ms ease;
+  opacity: 0.6;
+}
+.nav-link:hover::after { width: 100%; }
+.nav-link.active { color: #1f1f1f; }
+.nav-link.active::after { width: 100%; }
+
+/* Dropdown subtle fade/slide */
+.nav-dropdown { opacity: 0; transform: translateY(6px); transition: opacity 160ms ease, transform 160ms ease; }
+.group:hover .nav-dropdown { opacity: 1; transform: translateY(0); }
+
+/* Subtle card hover lift */
+.card-lift { transition: transform 220ms ease, box-shadow 220ms ease; }
+.card-lift:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.08); }
+
+/* Reduce tap highlight on mobile */
+* { -webkit-tap-highlight-color: transparent; }
+
+/* Subtle header shadow when scrolling */
+header.shadow-soft {
+  box-shadow: 0 8px 24px -12px rgba(31, 31, 31, 0.18);
+  transition: box-shadow 200ms ease;
+}
+
+/* Button microinteractions */
+.btn {
+  transition: transform 180ms ease, box-shadow 220ms ease, background-color 160ms ease, color 160ms ease;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(0,0,0,0.10); }
+.btn:active { transform: translateY(0); box-shadow: 0 6px 14px rgba(0,0,0,0.08); }
+.btn:focus { outline: none; box-shadow: 0 0 0 3px rgba(201,216,195,0.55), 0 10px 24px rgba(0,0,0,0.10); }
+
+/* Parallax layer hint */
+[data-parallax] { will-change: transform; }
+
+/* Media lightbox */
+.media-modal { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; z-index: 60; }
+.media-backdrop { position: absolute; inset: 0; background: rgba(31,31,31,0.6); opacity: 0; transition: opacity 180ms ease; }
+.media-content { position: relative; max-width: 90vw; max-height: 85vh; border-radius: 14px; overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,0.25); transform: scale(0.98); opacity: 0; transition: transform 200ms ease, opacity 200ms ease; background: #fff; }
+.media-modal.open { pointer-events: auto; }
+.media-modal.open .media-backdrop { opacity: 1; }
+.media-modal.open .media-content { transform: scale(1); opacity: 1; }
+.media-close { position: absolute; top: 10px; right: 10px; background: rgba(248,245,242,0.9); border: 1px solid #e8dfd6; border-radius: 10px; padding: 6px 10px; cursor: pointer; font-size: 14px; color: #1f1f1f; }
+
+/* Instagram portrait aspect (4:5) for vertical videos */
+.portrait-video { aspect-ratio: 4 / 5; display: block; }
+
+/* Square media utility for portfolio/gallery */
+.square-media { aspect-ratio: 1 / 1; }
